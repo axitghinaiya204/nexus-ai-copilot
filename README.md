@@ -126,7 +126,7 @@ pip install -r requirements.txt
 ### 5. Download & Add Dataset (`online_retail_II.xlsx`)
 Since the dataset file (~43 MB) exceeds GitHub's 25 MB browser upload limit, it is hosted under **GitHub Releases**:
 
-1. Download **`online_retail_II.xlsx`** here: [Download Dataset (v1.0-data)](PASTE_YOUR_DOWNLOAD_LINK_HERE)
+1. Download **`online_retail_II.xlsx`** here: [Download Dataset (v1.0-data)](https://github.com/axitghinaiya204/nexus-ai-copilot/releases/download/v1.0-data/online_retail_II.xlsx)
 2. Create a `data/` folder in the project root directory (if not already present) and place the downloaded file inside (`data/online_retail_II.xlsx`).
 3. *(Optional)* Place your annual report PDFs inside the `data/` folder — or upload both datasets and PDFs directly from **Data Management (M1)** and **Document Intelligence (M4)** inside the app.
 
