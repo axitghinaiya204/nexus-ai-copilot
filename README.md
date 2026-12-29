@@ -97,7 +97,7 @@ nexus-ai-copilot/
 - **Easy way:** Click the green **`<> Code`** button above → **`Download ZIP`** → extract the folder on your computer.
 - **Git way:**
   ```bash
-  git clone [https://github.com/](https://github.com/)<your-username>/nexus-ai-copilot.git
+  git clone [https://github.com/](https://github.com/)axitghinaiya204/nexus-ai-copilot.git
   cd nexus-ai-copilot
   ```
 
