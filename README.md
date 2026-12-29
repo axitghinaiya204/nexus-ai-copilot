@@ -123,8 +123,12 @@ pip install -r requirements.txt
    ```
 *(Without a `.env` key, the dashboard still runs in local fallback mode.)*
 
-### 5. Add Dataset & PDF Reports (If not included in `data/`)
-Create a `data/` folder in the root directory and place your Excel dataset (e.g., `online_retail_II.xlsx`) and annual report PDFs inside — or upload files directly from **Data Management (M1)** and **Document Intelligence (M4)** inside the app.
+### 5. Download & Add Dataset (`online_retail_II.xlsx`)
+Since the dataset file (~43 MB) exceeds GitHub's 25 MB browser upload limit, it is hosted under **GitHub Releases**:
+
+1. Download **`online_retail_II.xlsx`** here: [Download Dataset (v1.0-data)](PASTE_YOUR_DOWNLOAD_LINK_HERE)
+2. Create a `data/` folder in the project root directory (if not already present) and place the downloaded file inside (`data/online_retail_II.xlsx`).
+3. *(Optional)* Place your annual report PDFs inside the `data/` folder — or upload both datasets and PDFs directly from **Data Management (M1)** and **Document Intelligence (M4)** inside the app.
 
 ### 6. Launch the App
 ```bash
